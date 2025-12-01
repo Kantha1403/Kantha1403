@@ -24,7 +24,7 @@ A complete analysis and redesign of a fashion e-commerce return & refund system.
 - KPIs, risks, and operational improvements  
 
 👉 **Project Link:**  
-[Project 01 – Return & Refund Workflow](https://github.com/Kantha1403/Business-Analyst-Portfolio/tree/main/Project-01-Return-Refund-Workflow)
+[Project 01 – Return & Refund Workflow](https://github.com/Kantha1403/Business-Analyst-Portfolio/blob/main/Business%20analyst%20project1.pdf)
 
 ### **📌 2. Hospital Appointment & Patient Flow Optimization**  
 A hospital operations project focusing on reducing waiting time and improving patient movement.
