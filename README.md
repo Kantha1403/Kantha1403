@@ -36,7 +36,7 @@ A hospital operations project focusing on reducing waiting time and improving pa
 - KPIs, risks, and future enhancements  
 
 👉 **Project Link:**  
-[Project 02 – Hospital Patient Flow](https://github.com/Kantha1403/Business-Analyst-Portfolio/tree/main/Project-02-Hospital-Patient-Flow)
+[Project 02 – Hospital Patient Flow](https://github.com/Kantha1403/Business-Analyst-Portfolio/blob/main/BA%20project2.pdf)
 
 ## 🧠 Skills & Tools
 
